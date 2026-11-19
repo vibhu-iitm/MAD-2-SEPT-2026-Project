@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local configuration and generated data
+.env
+.env.*
+!.env.example
+instance/
+exports/
+tma_v2.db
+*.sqlite
+*.sqlite3
+
+# Redis and Celery runtime files
+dump.rdb
+celerybeat-schedule*
+
+# Local build output
+.dist/
