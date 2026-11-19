@@ -1,6 +1,6 @@
 # TMA V2 — Trekking Management Application
 
-A compact trekking management app built with Flask, SQLAlchemy, SQLite, Redis, Celery, Vue 3, Vue Router, Axios, and Bootstrap 5.
+IIT Madras MAD-2 September 2026 project: a trekking management app built with Flask, SQLAlchemy, SQLite, Redis, Celery, Vue 3, Vue Router, Axios, and Bootstrap 5.
 
 ## Features
 
